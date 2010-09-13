@@ -20,15 +20,15 @@ http://github.com/bdrister/AquaticPrime
 
 Inside your download you'll see a folder called "Source" which contains a "CoreFoundation" folder. 
 
-!imageurl!http://www.nimblehost.com/code/files/finder.png
+==no <img src="http://www.nimblehost.com/code/files/finder.png" /> ==
 
 Drag and drop the AquaticPrime.c and AquaticPrime.h files into your Xcode project in the Classes folder. Xcode will open a dialog box at this point - make sure to check the box to copy the files into your project.
 
-!imageurl!:http://www.nimblehost.com/code/files/add-files-options.png
+==no <img src="http://www.nimblehost.com/code/files/add-files-options.png" /> ==
 
 At this point you can try and build your project, but it will most likely fail with a number of errors. To fix this you'll need to add the -lcrypto flag to the Other Linker Flags, as seen below. Also, make sure Configuration is set to "All Configurations".
 
-!imageurl!:http://www.nimblehost.com/code/files/Project-MyApp-Info.png
+==no <img src="http://www.nimblehost.com/code/files/Project-MyApp-Info.png" /> ==
 
 The next step is to create a method that will check the license file a user enters to make sure it's valid. The basic structure of what this method should look like is in the main.c file (located in the same CoreFoundation directory as the AquaticPrime.h and AquaticPrime.c files mentioned above), so I won't include it here.
 
