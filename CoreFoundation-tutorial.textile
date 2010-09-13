@@ -26,11 +26,11 @@ The next step is to create a method that will check the license file a user ente
 
 When using this CoreFoundation version of AquaticPrime with an Objective-C Cocoa application, the important thing to remember is that you may need to do some conversions before using the AquaticPrime methods. 
 
-For example, if you have a @NSString@ that contains the file path to the license file that a user enters, you need to convert that @NSString@ to a @CFURLRef@ first before you can use the AquaticPrime method that will verify whether the file is valid or not. Here's one way to do so:
+For example, if you have an @NSString@ that contains the file path to the license file that a user enters, you need to convert that @NSString@ to a @CFURLRef@ first before you can use the AquaticPrime method that will verify whether the file is valid or not. Here's one way to do so:
 
 @CFURLRef filePathUrl = CFURLCreateWithString(kCFAllocatorDefault, (CFStringRef)filePath, NULL);@
 
-In the code above, the @filePath@ variable can be a @NSString@ that you've passed to the check license method you've created. Keep in mind, a @NSString@ containing the file path <b>must</b> include "file://" rather than just be the raw path. In other words, it should be "file:///User/Home/Desktop/..." and not "/User/Home/Desktop/...". If you are using the raw path (one that doesn't have the "file://" part) then you need to use @CFURLCreateWithFileSystemPath@. Once you've done this conversion, you can then call a method to verify the license file:
+In the code above, the @filePath@ variable can be an @NSString@ that you've passed to the check license method you've created. Keep in mind, an @NSString@ containing the file path <b>must</b> include "file://" rather than just be the raw path. In other words, it should be "file:///User/Home/Desktop/..." and not "/User/Home/Desktop/...". If you are using the raw path (one that doesn't have the "file://" part) then you need to use @CFURLCreateWithFileSystemPath@. Once you've done this conversion, you can then call a method to verify the license file:
 
 @APVerifyLicenseFile(filePathUrl);@
 
@@ -44,7 +44,7 @@ So now you have a CoreFoundation dictionary, but how do you convert it to an @NS
 
 @NSDictionary *userLicenseInfo = (NSDictionary *)cfUserLicenseInfo;@
 
-The reason this kind of conversion (from @CFDictionaryRef@ to @NSDictionary@) is possible is because these two types are toll-free bridged (which in very basic terms, means they know how to talk to each other), and all we're doing here is changing the pointer type to make the compiler happy.
+Side note: The reason this kind of conversion (from @CFDictionaryRef@ to @NSDictionary@) is possible is because these two types are "toll-free bridged":http://developer.apple.com/legacy/mac/library/documentation/Cocoa/Conceptual/CarbonCocoaDoc/Articles/interchangeableDataTypes.html, and all we're doing here is changing the pointer type to make the compiler happy.
 
 Now you have a @NSDictionary@ of the data included in the license file, and can use it to store info in @NSUserDefaults@ (which is a good approach to saving the "activation" status of your application - don't just create a flag that stores whether your application has been registerd or not, that's easily cracked by hackers).
 
