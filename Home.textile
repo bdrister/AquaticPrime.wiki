@@ -1,5 +1,5 @@
 Welcome to the AquaticPrime wiki!
 
-When I get a chance (once I get my current opus out the door and can see the light of day again), I'll move Lucas's old documentation over here, updating it as necessary. Until then, you can reference the "original documentation":http://aquaticmac.com/guide/, with the understanding that it's a bit out-of-date.
+When I get a chance (once I get my current opus out the door and can see the light of day again), I'll move Lucas's old documentation over here, updating it as necessary. Until then, you can reference the "original documentation":http://aquaticmac.com/guide/, with the understanding that it's a bit out-of-date, or a contributed [[CoreFoundation tutorial]].
 
 If you have questions you'd like to see addressed in the documentation update, check out [[Documentation Wishlist]].
