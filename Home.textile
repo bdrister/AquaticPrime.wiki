@@ -32,11 +32,11 @@ The next step is to create a method that will check the license file a user ente
 
 When using this CoreFoundation version of AquaticPrime with an Objective-C Cocoa application, the important thing to remember is that you may need to do some conversions before using the AquaticPrime methods. 
 
-For example, if you have a NSString that contains the file path to the license file that a user enters, you need to convert that NSString to a CFURLRef first before you can use the AquaticPrime method that will verify whether the file is valid or not. Here's one way to do so:
+For example, if you have a @NSString@ that contains the file path to the license file that a user enters, you need to convert that @NSString@ to a @CFURLRef@ first before you can use the AquaticPrime method that will verify whether the file is valid or not. Here's one way to do so:
 
 @CFURLRef filePathUrl = CFURLCreateWithString(kCFAllocatorDefault, (CFStringRef)filePath, NULL);@
 
-In the code above, the filePath variable can be a NSString that you've passed to the check license method you've created. Keep in mind, a NSString containing the file path must include "file://" rather than just be the raw path. In other words, it should be "file:///User/Home/Desktop/..." and not "/User/Home/Desktop/...". If you are using the raw path (one that doesn't have the "file://" part) then you need to use CFURLCreateWithFileSystemPath. Once you've done this conversion, you can then call a method to verify the license file:
+In the code above, the @filePath@ variable can be a @NSString@ that you've passed to the check license method you've created. Keep in mind, a @NSString@ containing the file path <b>must</b> include "file://" rather than just be the raw path. In other words, it should be "file:///User/Home/Desktop/..." and not "/User/Home/Desktop/...". If you are using the raw path (one that doesn't have the "file://" part) then you need to use @CFURLCreateWithFileSystemPath@. Once you've done this conversion, you can then call a method to verify the license file:
 
 @APVerifyLicenseFile(filePathUrl);@
 
@@ -46,12 +46,12 @@ Once you have that working, you may want to access the data in the license file 
 
 @CFDictionaryRef cfUserLicenseInfo = APCreateDictionaryForLicenseFile(filePathUrl);@
 
-So now you have a CoreFoundation dictionary, but how do you convert it to an NSDictionary to more easily access the data? This is easily done like so:
+So now you have a CoreFoundation dictionary, but how do you convert it to an @NSDictionary@ to more easily access the data? This is easily done like so:
 
 @NSDictionary *userLicenseInfo = (NSDictionary *)cfUserLicenseInfo;@
 
-The reason this kind of conversion (from CFDictionaryRef to NSDictionary) is possible is because these two types are toll-free bridged (which in very basic terms, means they know how to talk to each other), and all we're doing here is changing the pointer type to make the compiler happy.
+The reason this kind of conversion (from @CFDictionaryRef@ to @NSDictionary@) is possible is because these two types are toll-free bridged (which in very basic terms, means they know how to talk to each other), and all we're doing here is changing the pointer type to make the compiler happy.
 
-Now you have a NSDictionary of the data included in the license file, and can use it to store info in NSUserDefaults (which is a good approach to saving the "activation" status of your application - don't just create a flag that stores whether your application has been registerd or not, that's easily cracked by hackers).
+Now you have a @NSDictionary@ of the data included in the license file, and can use it to store info in @NSUserDefaults@ (which is a good approach to saving the "activation" status of your application - don't just create a flag that stores whether your application has been registerd or not, that's easily cracked by hackers).
 
 Hopefully this short tutorial helps you incorporate the CoreFoundation version of AquaticPrime into your own application. If time permits, we'll add more specific information on how to write the method that checks whether a license file is valid or not. Fortunately, the basic structure is well documented in the main.c file mentioned above.
