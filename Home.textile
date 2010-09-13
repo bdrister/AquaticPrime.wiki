@@ -24,7 +24,7 @@ Drag and drop the AquaticPrime.c and AquaticPrime.h files into your Xcode projec
 
 <img src="http://www.nimblehost.com/code/files/add-files-options.png" />
 
-At this point you can try and build your project, but it will most likely fail with a number of errors. To fix this you'll need to add the -lcrypto flag to the Other Linker Flags, as seen below. Also, make sure Configuration is set to "All Configurations".
+At this point you can try and build your project, but it will most likely fail with a number of errors. To fix this you'll need to add the @-lcrypto@ flag to the Other Linker Flags, as seen below. Also, make sure Configuration is set to "All Configurations".
 
 <img src="http://www.nimblehost.com/code/files/project-myapp-info.png" />
 
