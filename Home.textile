@@ -20,7 +20,7 @@ http://github.com/bdrister/AquaticPrime
 
 Inside your download you'll see a folder called "Source" which contains a "CoreFoundation" folder. 
 
-!imageurl!:http://www.nimblehost.com/code/files/finder.png
+!imageurl!http://www.nimblehost.com/code/files/finder.png
 
 Drag and drop the AquaticPrime.c and AquaticPrime.h files into your Xcode project in the Classes folder. Xcode will open a dialog box at this point - make sure to check the box to copy the files into your project.
 
