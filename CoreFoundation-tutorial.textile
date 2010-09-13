@@ -8,7 +8,7 @@ Before explaining how to add this awesomeness to your app, keep the following in
 <ul><li>This brief tutorial explains how to add the CoreFoundation version of AquaticPrime to your Xcode project to make sure license files are properly validated. It does not go over how to create and send license files to your customers.</li><li>Work in progress - this tutorial will (hopefully) be added to and improved over time, but it's not perfect and can't magically fix your problems. If you run into any problems after adding AquaticPrime to your project, use Xcode to add breakpoints in your code, then step through your program to see where the problem is occuring</li></ul>
 All set? Let's get started then.
 
-First, you'll want to download AquaticPrime via the "Download Source" button above.
+First, you'll want to download AquaticPrime via "Source" > "Download Source" above.
 
 Inside your download you'll see a folder called "Source" which contains a "CoreFoundation" folder. 
 
