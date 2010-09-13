@@ -1,1 +1,5 @@
 Welcome to the AquaticPrime wiki!
+
+Eventually, I would like to move the documentation here, but as there wasn't an explicit license on the original documentation, I'm hesitant to just copy it wholesale from the original site. If I receive a blessing from Lucas, I'll do so, but until then, you can reference the "original documentation":http://aquaticmac.com/guide/.
+
+Or, feel free to start creating your own documentation here.
