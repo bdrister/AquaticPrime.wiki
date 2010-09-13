@@ -1,0 +1,4 @@
+What questions do you have that could be answered better by the documentation?
+
+* I heard a rumor Aquatic Prime was easy to crack. Why is that rumor misguided, and based on the assumption you're doing something strongly discouraged for that very reason?
+* Best practices for license storage and validation once the user gives it to you
