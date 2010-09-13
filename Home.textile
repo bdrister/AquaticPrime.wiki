@@ -28,7 +28,7 @@ Drag and drop the AquaticPrime.c and AquaticPrime.h files into your Xcode projec
 
 At this point you can try and build your project, but it will most likely fail with a number of errors. To fix this you'll need to add the -lcrypto flag to the Other Linker Flags, as seen below. Also, make sure Configuration is set to "All Configurations".
 
-<img src="http://www.nimblehost.com/code/files/Project-MyApp-Info.png" />
+<img src="http://www.nimblehost.com/code/files/" />
 
 The next step is to create a method that will check the license file a user enters to make sure it's valid. The basic structure of what this method should look like is in the main.c file (located in the same CoreFoundation directory as the AquaticPrime.h and AquaticPrime.c files mentioned above), so I won't include it here.
 
