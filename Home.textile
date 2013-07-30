@@ -7,3 +7,5 @@ Another guide, explaining the concepts, and with lots of information to prevent 
 If you have questions you'd like to see addressed in the documentation update, check out [[Documentation Wishlist]].
 
 Have a look at [[Tips and Tricks]] and [[Safety Hints]].
+
+There is a list of [[Alternative Implementations]].
