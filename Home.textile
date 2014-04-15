@@ -1,10 +1,14 @@
 Welcome to the AquaticPrime wiki!
 
-When I get a chance (once I get my current opus out the door and can see the light of day again), I'll move Lucas's old documentation over here, updating it as necessary. Until then, you can reference the "original documentation":http://aquaticmac.com/guide/, with the understanding that it's a bit out-of-date, or a contributed [[CoreFoundation tutorial]].
+Sadly, as is likely apparent, I (bdrister) have moved on to other things and haven't written a line of Mac code in years. However, I'm still happy to field the occasional pull request, but understand that it may be a few months before I respond to things. It can be a good idea to check out the network tab of this repository to see if other people have made interesting updates to the source since I've last merged pull requests.
+
+As of April 2014, Lucas's "old documentation":http://aquaticmac.com/guide/ isn't working, but I'm leaving the link in place in case it's just temporarily down.
+
+Alternatively, you can check out a contributed [[CoreFoundation tutorial]].
 
 Another guide, explaining the concepts, and with lots of information to prevent piracy and cracking, is here: "http://www.tempel.org/UsingAquaticPrime/":http://www.tempel.org/UsingAquaticPrime/
 
-If you have questions you'd like to see addressed in the documentation update, check out [[Documentation Wishlist]].
+If you have questions you'd like to see addressed in a documentation update, check out [[Documentation Wishlist]].
 
 Have a look at [[Tips and Tricks]] and [[Safety Hints]].
 
